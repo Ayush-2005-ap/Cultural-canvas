@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,600|Raleway:700" rel="stylesheet">
+    <style>
+        /* General Page Styling */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #000; /* Set background to black */
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .page {
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            position: relative;
+            text-align: center;
+        }
+
+        /* About Us Section */
+        .about-us svg text {
+            font-family: 'Raleway', sans-serif;
+            font-size: 90px;
+            font-weight: bold;
+            fill: #f39c12; /* Vibrant gold color */
+            text-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            animation: textSlide 2.5s ease-in-out forwards;
+        }
+
+        /* Team Moto Section */
+        .team-moto {
+            font-family: 'Raleway', sans-serif;
+            font-size: 40px;
+            font-weight: 600;
+            margin-bottom: 50px;
+            opacity: 0;
+            animation: fadeIn 2s 0.5s forwards;
+            color: #f39c12; /* Match the gold color */
+        }
+
+        /* Team Details Section */
+        .team-details {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 2s 1s forwards;
+        }
+
+        .team-details h3 {
+            font-size: 30px;
+            margin-bottom: 15px;
+            transform: translateY(20px);
+            opacity: 0;
+            animation: slideIn 0.8s forwards;
+            animation-delay: calc(0.2s * var(--i));
+            color: #fff;
+            background: rgba(243, 156, 18, 0.2); /* Semi-transparent gold */
+            padding: 10px 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            width: 70%;
+            text-align: center;
+        }
+
+        /* Text Slide Animation */
+        @keyframes textSlide {
+            0% { 
+                opacity: 0; 
+                transform: translateX(-100%); 
+            }
+            100% { 
+                opacity: 1; 
+                transform: translateX(0); 
+            }
+        }
+
+        /* Fade-In Animations */
+        @keyframes fadeIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(20px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        /* Slide-In Animation */
+        @keyframes slideIn {
+            from { 
+                transform: translateY(20px); 
+                opacity: 0; 
+            }
+            to { 
+                transform: translateY(0); 
+                opacity: 1; 
+            }
+        }
+
+        /* Reference Section */
+        .references {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px; /* Increased from 14px to 18px */
+    color: #ccc;
+    margin-top: 50px;
+    text-align: left;
+    width: 80%;
+    max-width: 800px;
+}
+
+.references h4 {
+    font-size: 22px; /* Increased from 18px to 22px */
+    color: #f39c12;
+    margin-bottom: 10px;
+}
+
+
+        .references ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .references ul li {
+            margin-bottom: 5px;
+        }
+
+        .references ul li a {
+            color: #f39c12;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .references ul li a:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Page 1: About Us -->
+    <div class="page about-us">
+        <svg viewBox="0 0 1320 300">
+            <text x="50%" y="50%" dy=".35em" text-anchor="middle">
+                About Us
+            </text>
+        </svg>
+    </div>
+
+    <!-- Team Moto Section -->
+    <div class="team-moto">
+        Roots and Rhyme, Building Beyond Time
+    </div>
+
+    <!-- Team Details Section -->
+    <div class="team-details" id="team-details">
+        <h3 style="--i: 1;">Ayush Pandey</h3>
+        <h3 style="--i: 2;"></h3>
+        <h3 style="--i: 3;"></h3>
+        <h3 style="--i: 4;">Atharv Tomar</h3>
+        <h3 style="--i: 5;"></h3>
+        <h3 style="--i: 6;"></h3>
+        <h3 style="--i: 7;">Anmol Tomar</h3>
+    </div>
+
+    <!-- References Section -->
+    <div class="references">
+        <h4>References:</h4>
+        <ul>
+            <li>Pexels.com (high-res pictures)</li>
+            <li>Wikipedia (for historical content)</li>
+            <li>Jpeg to png converter</li>
+            <li>Non-copyright music: <a href="https://pixabay.com/music/" target="_blank">https://pixabay.com/music/</a></li>
+            <li>Google API used: GoogleCharts</li>
+        </ul>
+    </div>
+    <footer>
+       <span>&copy; 2024. All rights reserved.</span>
+       <span>9411xxxxxx</span>
+    </footer>
+</body>
+</html>
